@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vivek Mens Parlour - Salon Appointment Booking System
 
 A modern, premium salon appointment booking system built with React, Tailwind CSS, Node.js, Express, and MongoDB.
@@ -201,3 +202,6 @@ For issues or questions, please contact the development team.
 ---
 
 **Built with ❤️ for Vivek Mens Parlour**
+=======
+# vivek-mens-parlour
+>>>>>>> c59dd487d2ff7e3dc5cbcd3426d474b81e4976c7
